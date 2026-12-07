@@ -87,8 +87,4 @@ The [efficiency/](efficiency/) directory contains computational efficiency resul
 
 ## Classification Visualizations
 
-The [original_viz/](original_viz/) directory contains classification visualizations for the benchmark datasets.
-
-## Citation
-
-If you use this implementation in your research, please cite the accompanying FKANMamba paper. Publication details will be updated upon acceptance.
+The [original_viz/](original_viz/) directory contains classification visualizations for the datasets.
