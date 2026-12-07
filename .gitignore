@@ -1,0 +1,11 @@
+hsi_datasets/
+ablation/
+efficiency/
+original_viz/
+results/
+
+*.log
+*.ckpt
+.vscode/
+__pycache__/
+*.zip
