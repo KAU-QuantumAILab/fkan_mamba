@@ -1,11 +1,30 @@
-hsi_datasets/
-ablation/
-efficiency/
-original_viz/
-results/
 
+# Datasets
+hsi_datasets/
+*.mat
+
+# Training logs
+logs/
 *.log
+
+# Model checkpoints
+*.pth
+*.pt
+*.h5
+*.hdf5
+*.keras
 *.ckpt
+*.ckpt.*
+*.safetensors
+
+# Temporary files
 .vscode/
 __pycache__/
+*.pyc
+
+# Compressed archives
 *.zip
+*.rar
+*.tar
+*.gz
+*.7z

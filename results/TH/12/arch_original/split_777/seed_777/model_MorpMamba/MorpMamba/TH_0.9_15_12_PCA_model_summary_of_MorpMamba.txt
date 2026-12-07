@@ -1,0 +1,37 @@
+Model: "morp_ss_mamba_model"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ spectral_spatial_token_gen  multiple                  3334      
+ eration (SpectralSpatialTo                                      
+ kenGeneration)                                                  
+                                                                 
+ multi_head_attention (Mult  multiple                  12480     
+ iHeadAttention)                                                 
+                                                                 
+ morp_spectral_spatial_feat  multiple                  8320      
+ ure_enhancement (MorpSpect                                      
+ ralSpatialFeatureEnhanceme                                      
+ nt)                                                             
+                                                                 
+ state_space_model (StateSp  multiple                  8320      
+ aceModel)                                                       
+                                                                 
+ dense_7 (Dense)             multiple                  8320      
+                                                                 
+ dropout_1 (Dropout)         multiple                  0 (unused)
+                                                                 
+ dense_8 (Dense)             multiple                  2322      
+                                                                 
+=================================================================
+Total params: 43096 (168.34 KB)
+Trainable params: 43096 (168.34 KB)
+Non-trainable params: 0 (0.00 Byte)
+_________________________________________________________________
+
+Total Parameters: 43096
+
+Total Parameters: 43096
+Trainable Parameters: 43096
+Non-trainable Parameters: 0
+FLOPs (batch=1): 11647585

@@ -1,0 +1,16 @@
+layer_name,layer_type,is_kan_related,trainable_params,non_trainable_params,total_params
+ConvKAN1.linear,KANLinear,1,1200,0,1200
+ConvKAN2.linear,KANLinear,1,1280,0,1280
+ConvKAN3.linear,KANLinear,1,5120,0,5120
+ConvKAN4.linear.layernorm,LayerNorm,1,576,0,576
+ConvKAN4.linear.rbf,RadialBasisFunction,1,0,5,5
+ConvKAN4.linear.spline_linear,SplineLinear,1,92160,0,92160
+ConvKAN4.linear.base_linear,Linear,1,18496,0,18496
+KAN1.layers.0.layernorm,LayerNorm,1,512,0,512
+KAN1.layers.0.rbf,RadialBasisFunction,1,0,8,8
+KAN1.layers.0.spline_linear,SplineLinear,1,65536,0,65536
+KAN1.layers.0.base_linear,Linear,1,8224,0,8224
+KAN1.layers.1.layernorm,LayerNorm,1,64,0,64
+KAN1.layers.1.rbf,RadialBasisFunction,1,0,8,8
+KAN1.layers.1.spline_linear,SplineLinear,1,4096,0,4096
+KAN1.layers.1.base_linear,Linear,1,528,0,528

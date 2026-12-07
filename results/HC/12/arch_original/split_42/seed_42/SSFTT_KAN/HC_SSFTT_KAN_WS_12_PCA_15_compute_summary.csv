@@ -1,0 +1,2 @@
+Model,Dataset,Window Size,PCA Bands,Batch Size,Parameters,FLOPs
+SSFTT_KAN,HC,12,15,56,15062613,171136593

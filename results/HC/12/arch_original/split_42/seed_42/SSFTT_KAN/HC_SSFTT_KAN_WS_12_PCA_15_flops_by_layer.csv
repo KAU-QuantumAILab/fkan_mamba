@@ -1,0 +1,54 @@
+Layer,Type,Input Shape,Output Shape,FLOPs,Is KAN
+conv3d_features.0,Conv3d,"[[1, 1, 15, 12, 12]]","[1, 8, 13, 10, 10]",572000,0
+conv3d_features.1,BatchNorm3d,"[[1, 8, 13, 10, 10]]","[1, 8, 13, 10, 10]",20800,0
+conv3d_features.2,ReLU,"[[1, 8, 13, 10, 10]]","[1, 8, 13, 10, 10]",10400,0
+conv2d_features.0.rbf,RadialBasisFunction,"[[1, 104, 100]]","[1, 104, 100, 4]",166400,1
+conv2d_features.0.spline_conv,SplineConv2D,"[[1, 416, 10, 10]]","[1, 64, 8, 8]",30674944,1
+conv2d_features.0.base_conv,Conv2d,"[[1, 104, 10, 10]]","[1, 64, 8, 8]",7671808,1
+conv2d_features.1,BatchNorm2d,"[[1, 64, 8, 8]]","[1, 64, 8, 8]",8192,0
+conv2d_features.2,ReLU,"[[1, 64, 8, 8]]","[1, 64, 8, 8]",4096,0
+transformer.layers.0.0.fn.norm,LayerNorm,"[[1, 5, 64]]","[1, 5, 64]",640,0
+transformer.layers.0.0.fn.fn.to_qkv.layers.0.base_activation,SiLU,"[[5, 64]]","[5, 64]",320,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.0,KANLinear,"[[5, 64]]","[5, 512]",2328640,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.1,BatchNorm1d,"[[5, 512]]","[5, 512]",5120,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.2.base_activation,SiLU,"[[5, 512]]","[5, 512]",2560,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.2,KANLinear,"[[5, 512]]","[5, 512]",18629120,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.3,BatchNorm1d,"[[5, 512]]","[5, 512]",5120,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.4.base_activation,SiLU,"[[5, 512]]","[5, 512]",2560,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.4,KANLinear,"[[5, 512]]","[5, 512]",18629120,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.5,BatchNorm1d,"[[5, 512]]","[5, 512]",5120,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.6.base_activation,SiLU,"[[5, 512]]","[5, 512]",2560,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.6,KANLinear,"[[5, 512]]","[5, 512]",18629120,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.7,BatchNorm1d,"[[5, 512]]","[5, 512]",5120,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.8.base_activation,SiLU,"[[5, 512]]","[5, 512]",2560,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.8,KANLinear,"[[5, 512]]","[5, 192]",7160320,1
+transformer.layers.0.0.fn.fn.to_qkv.layers.9,BatchNorm1d,"[[5, 192]]","[5, 192]",1920,1
+transformer.layers.0.0.fn.fn.nn1.layers.0.base_activation,SiLU,"[[5, 64]]","[5, 64]",320,1
+transformer.layers.0.0.fn.fn.nn1.layers.0,KANLinear,"[[5, 64]]","[5, 512]",2328640,1
+transformer.layers.0.0.fn.fn.nn1.layers.1,BatchNorm1d,"[[5, 512]]","[5, 512]",5120,1
+transformer.layers.0.0.fn.fn.nn1.layers.2.base_activation,SiLU,"[[5, 512]]","[5, 512]",2560,1
+transformer.layers.0.0.fn.fn.nn1.layers.2,KANLinear,"[[5, 512]]","[5, 512]",18629120,1
+transformer.layers.0.0.fn.fn.nn1.layers.3,BatchNorm1d,"[[5, 512]]","[5, 512]",5120,1
+transformer.layers.0.0.fn.fn.nn1.layers.4.base_activation,SiLU,"[[5, 512]]","[5, 512]",2560,1
+transformer.layers.0.0.fn.fn.nn1.layers.4,KANLinear,"[[5, 512]]","[5, 64]",2572800,1
+transformer.layers.0.0.fn.fn.nn1.layers.5,BatchNorm1d,"[[5, 64]]","[5, 64]",640,1
+transformer.layers.0.1.fn.norm,LayerNorm,"[[1, 5, 64]]","[1, 5, 64]",640,0
+transformer.layers.0.1.fn.fn.net.0.layers.0.base_activation,SiLU,"[[5, 64]]","[5, 64]",320,1
+transformer.layers.0.1.fn.fn.net.0.layers.0,KANLinear,"[[5, 64]]","[5, 512]",2328640,1
+transformer.layers.0.1.fn.fn.net.0.layers.1,BatchNorm1d,"[[5, 512]]","[5, 512]",5120,1
+transformer.layers.0.1.fn.fn.net.0.layers.2.base_activation,SiLU,"[[5, 512]]","[5, 512]",2560,1
+transformer.layers.0.1.fn.fn.net.0.layers.2,KANLinear,"[[5, 512]]","[5, 512]",18629120,1
+transformer.layers.0.1.fn.fn.net.0.layers.3,BatchNorm1d,"[[5, 512]]","[5, 512]",5120,1
+transformer.layers.0.1.fn.fn.net.0.layers.4.base_activation,SiLU,"[[5, 512]]","[5, 512]",2560,1
+transformer.layers.0.1.fn.fn.net.0.layers.4,KANLinear,"[[5, 512]]","[5, 8]",565760,1
+transformer.layers.0.1.fn.fn.net.0.layers.5,BatchNorm1d,"[[5, 8]]","[5, 8]",80,1
+transformer.layers.0.1.fn.fn.net.2.layers.0.base_activation,SiLU,"[[5, 8]]","[5, 8]",40,1
+transformer.layers.0.1.fn.fn.net.2.layers.0,KANLinear,"[[5, 8]]","[5, 512]",291080,1
+transformer.layers.0.1.fn.fn.net.2.layers.1,BatchNorm1d,"[[5, 512]]","[5, 512]",5120,1
+transformer.layers.0.1.fn.fn.net.2.layers.2.base_activation,SiLU,"[[5, 512]]","[5, 512]",2560,1
+transformer.layers.0.1.fn.fn.net.2.layers.2,KANLinear,"[[5, 512]]","[5, 512]",18629120,1
+transformer.layers.0.1.fn.fn.net.2.layers.3,BatchNorm1d,"[[5, 512]]","[5, 512]",5120,1
+transformer.layers.0.1.fn.fn.net.2.layers.4.base_activation,SiLU,"[[5, 512]]","[5, 512]",2560,1
+transformer.layers.0.1.fn.fn.net.2.layers.4,KANLinear,"[[5, 512]]","[5, 64]",2572800,1
+transformer.layers.0.1.fn.fn.net.2.layers.5,BatchNorm1d,"[[5, 64]]","[5, 64]",640,1
+nn1,Linear,"[[1, 64]]","[1, 17]",2193,0

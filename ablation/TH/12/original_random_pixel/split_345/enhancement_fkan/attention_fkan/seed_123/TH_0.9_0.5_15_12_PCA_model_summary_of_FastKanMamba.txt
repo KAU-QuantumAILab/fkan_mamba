@@ -1,0 +1,31 @@
+Model: "ssfks_mamba_model"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ spectral_spatial_token_gen  multiple                  1024      
+ eration (SpectralSpatialTo                                      
+ kenGeneration)                                                  
+                                                                 
+ multi_head_kan_attention (  multiple                  25848     
+ MultiHeadKANAttention)                                          
+                                                                 
+ spectral_spatial_feature_e  multiple                  18640     
+ nhancement (SpectralSpatia                                      
+ lFeatureEnhancement)                                            
+                                                                 
+ state_space_model (StateSp  multiple                  8320      
+ aceModel)                                                       
+                                                                 
+ dense_7 (Dense)             multiple                  0 (unused)
+                                                                 
+ dropout_1 (Dropout)         multiple                  0 (unused)
+                                                                 
+ dense_8 (Dense)             multiple                  1170      
+                                                                 
+=================================================================
+Total params: 55002 (214.85 KB)
+Trainable params: 55002 (214.85 KB)
+Non-trainable params: 0 (0.00 Byte)
+_________________________________________________________________
+
+Total Parameters: 55002

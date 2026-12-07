@@ -1,0 +1,25 @@
+{
+  "dataset": "TH",
+  "window_size": 12,
+  "num_pca_bands": 15,
+  "enhancement": "dense",
+  "attention": "dense",
+  "model_seed": 777,
+  "split_seed": 345,
+  "split_protocol": "original_random_pixel",
+  "train_ratio": 0.5,
+  "validation_ratio": 0.5,
+  "test_ratio": 0.9,
+  "train_samples": 27868,
+  "val_samples": 27868,
+  "test_samples": 501630,
+  "epochs": 50,
+  "batch_size": 56,
+  "data_pipeline": "index_split_numpy_train_lazy_predict",
+  "split_fingerprints": {
+    "train": "64ff24dea5c207f955f73fdd86f45c00582bed0a48d3558c575f50958c140df1",
+    "validation": "1fbce7bab55409d6161060c0d6b1547b00b6788219282df28afdee9d9f21bde3",
+    "test": "f440cbe1f88776b9c8b9d2197916b265b4e371a236b805bf22eb207836f42651"
+  },
+  "prediction_batch_size": 32
+}

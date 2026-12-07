@@ -1,0 +1,18 @@
+{
+  "dataset": "HH",
+  "window_size": 12,
+  "num_pca_bands": 15,
+  "enhancement": "fkan",
+  "attention": "mlp",
+  "model_seed": 42,
+  "split_seed": 345,
+  "split_protocol": "original_random_pixel",
+  "train_ratio": 0.5,
+  "validation_ratio": 0.5,
+  "test_ratio": 0.9,
+  "train_samples": 19334,
+  "val_samples": 19335,
+  "test_samples": 348024,
+  "epochs": 50,
+  "batch_size": 56
+}

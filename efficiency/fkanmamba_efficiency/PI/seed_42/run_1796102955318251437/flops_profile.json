@@ -1,0 +1,14 @@
+{
+  "graph_profiled_flops_per_patch": 23328132,
+  "graph_profiled_gflops_per_patch": 0.023328132,
+  "input_shape": [
+    1,
+    12,
+    12,
+    15
+  ],
+  "method": "tf.compat.v1.profiler float_operation, frozen inference graph, batch=1",
+  "contains_control_flow": false,
+  "limitations": "Control-flow bodies may be undercounted; graph profiling also omits some non-MAC operations. Do not cite as exact FLOPs.",
+  "safe_to_claim_exact_flops": false
+}

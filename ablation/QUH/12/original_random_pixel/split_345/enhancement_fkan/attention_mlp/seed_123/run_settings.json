@@ -1,0 +1,25 @@
+{
+  "dataset": "QUH",
+  "window_size": 12,
+  "num_pca_bands": 15,
+  "enhancement": "fkan",
+  "attention": "mlp",
+  "model_seed": 123,
+  "split_seed": 345,
+  "split_protocol": "original_random_pixel",
+  "train_ratio": 0.5,
+  "validation_ratio": 0.5,
+  "test_ratio": 0.9,
+  "train_samples": 47744,
+  "val_samples": 47745,
+  "test_samples": 859404,
+  "epochs": 50,
+  "batch_size": 56,
+  "data_pipeline": "index_split_numpy_train_lazy_predict",
+  "split_fingerprints": {
+    "train": "85239d63c57843086b98d1c8fd4ec33bb6b47daae2d04ffd981780f091f8c496",
+    "validation": "3c38e0c8fdd90b9fc617b1c251aa7edaf337759a2290bdad2673ab1954d95d14",
+    "test": "1b52f22ca84ecda1ccca98b7f59e7af0d99099aea83415dc69a622f3aaa9c987"
+  },
+  "prediction_batch_size": 32
+}

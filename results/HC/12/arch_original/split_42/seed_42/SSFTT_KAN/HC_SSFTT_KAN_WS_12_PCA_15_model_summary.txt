@@ -1,0 +1,15 @@
+Model: "SSFTT_KAN"
+================================================================================
+Dataset: HC
+Window Size: 12
+PCA Bands: 15
+Batch Size: 56
+================================================================================
+Parameters: 15062613
+FLOPs: 171136593
+================================================================================
+
+Whole-model parameter count is saved to:
+/home/qlab/Downloads/KANbaseline/HyperKAN-main/results_disjoint_greedy_blocks/SSFTT_KAN_bs_56_Tr_0.5_Val_0.5_Te_0.9/HC_SplitWS_12_ModelWS_12/block_32_split_42/seed_42/HC_SSFTT_KAN_WS_12_PCA_15_parameter_count.csv
+Layer-wise FLOPs are saved to:
+/home/qlab/Downloads/KANbaseline/HyperKAN-main/results_disjoint_greedy_blocks/SSFTT_KAN_bs_56_Tr_0.5_Val_0.5_Te_0.9/HC_SplitWS_12_ModelWS_12/block_32_split_42/seed_42/HC_SSFTT_KAN_WS_12_PCA_15_flops_by_layer.csv

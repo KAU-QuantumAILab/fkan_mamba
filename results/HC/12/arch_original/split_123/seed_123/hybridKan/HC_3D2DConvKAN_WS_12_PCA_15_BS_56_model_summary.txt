@@ -1,0 +1,39 @@
+Model: "3D2DConvKAN"
+======================================================================
+Dataset: HC
+Window Size: 12
+PCA Bands: 15
+Batch Size: 56
+
+Layer parameter summary
+----------------------------------------------------------------------
+Layer                                    Type                               Params   KAN
+ConvKAN1.linear                          KANLinear                            1200     1
+ConvKAN2.linear                          KANLinear                            1280     1
+ConvKAN3.linear                          KANLinear                            5120     1
+ConvKAN4.linear.layernorm                LayerNorm                             576     1
+ConvKAN4.linear.rbf                      RadialBasisFunction                     5     1
+ConvKAN4.linear.spline_linear            SplineLinear                        92160     1
+ConvKAN4.linear.base_linear              Linear                              18496     1
+KAN1.layers.0.layernorm                  LayerNorm                             512     1
+KAN1.layers.0.rbf                        RadialBasisFunction                     8     1
+KAN1.layers.0.spline_linear              SplineLinear                        65536     1
+KAN1.layers.0.base_linear                Linear                               8224     1
+KAN1.layers.1.layernorm                  LayerNorm                              64     1
+KAN1.layers.1.rbf                        RadialBasisFunction                     8     1
+KAN1.layers.1.spline_linear              SplineLinear                         4096     1
+KAN1.layers.1.base_linear                Linear                                528     1
+
+Total params: 197813
+Trainable params: 197792
+Non-trainable params: 21
+KAN total params: 197813
+KAN trainable params: 197792
+KAN non-trainable params: 21
+Non-KAN params: 0
+
+Total FLOPs: 8377824
+KAN FLOPs: 8375520
+Non-KAN FLOPs: 2304
+
+FLOPs convention: Conv/Linear FLOPs = 2 * MACs. Custom KAN basis FLOPs are approximate.

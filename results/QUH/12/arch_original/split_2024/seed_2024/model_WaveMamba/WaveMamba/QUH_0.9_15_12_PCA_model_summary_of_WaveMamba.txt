@@ -1,0 +1,33 @@
+Model: "ss_mamba_model"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ spectral_spatial_wave_toke  multiple                  1024      
+ n_generation (SpectralSpat                                      
+ ialWaveTokenGeneration)                                         
+                                                                 
+ spectral_spatial_feature_e  multiple                  2112      
+ nhancement (SpectralSpatia                                      
+ lFeatureEnhancement)                                            
+                                                                 
+ state_space_mode (StateSpa  multiple                  13440     
+ ceMode)                                                         
+                                                                 
+ dense_6 (Dense)             multiple                  0 (unused)
+                                                                 
+ dropout (Dropout)           multiple                  0 (unused)
+                                                                 
+ dense_7 (Dense)             multiple                  390       
+                                                                 
+=================================================================
+Total params: 16966 (66.27 KB)
+Trainable params: 16966 (66.27 KB)
+Non-trainable params: 0 (0.00 Byte)
+_________________________________________________________________
+
+Total Parameters: 16966
+
+Total Parameters: 16966
+Trainable Parameters: 16966
+Non-trainable Parameters: 0
+FLOPs (batch=1): 299073
